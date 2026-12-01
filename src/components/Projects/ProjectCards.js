@@ -15,10 +15,12 @@ function ProjectCards(props) {
         </Card.Text>
 
         <div className="mt-auto pt-2 project-card-actions">
-          <Button variant="primary" href={props.ghLink} target="_blank" rel="noreferrer">
-            <BsGithub /> &nbsp;
-            {props.isBlog ? "Blog" : "GitHub"}
-          </Button>
+          {props.ghLink && (
+            <Button variant="primary" href={props.ghLink} target="_blank" rel="noreferrer">
+              <BsGithub /> &nbsp;
+              {props.isBlog ? "Blog" : "GitHub"}
+            </Button>
+          )}
 
           {/* If the component contains Demo link and if it's not a Blog then, it will render the below component  */}
           {!props.isBlog && props.demoLink && (
