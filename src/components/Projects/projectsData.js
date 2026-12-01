@@ -17,7 +17,7 @@ const projectsData = [
     isBlog: false,
     title: "Polyp Detection via Semantic Segmentation (U-Net)",
     description:
-      "Automated polyp segmentation in colonoscopy images (Kvasir-SEG, 256×256) comparing a PyTorch U-Net baseline (IoU 0.531, Dice 0.648) against a ResNet34 transfer learning model with BCE + Dice loss (IoU 0.805, Dice 0.875) and a Gradio interface. Technologies: Python, PyTorch, U-Net, Computer Vision, Semantic Segmentation, segmentation_models_pytorch, Transfer Learning, Gradio, Google Colab, Medical Imaging.",
+      "Automated polyp segmentation in colonoscopy images comparing a PyTorch U-Net baseline against a ResNet34 transfer learning model with a Gradio interface. Technologies: Python, PyTorch, U-Net, Computer Vision, Semantic Segmentation, Gradio.",
     ghLink: "https://github.com/emnabm/polyp-segmentation-unet",
   },
   {
@@ -27,8 +27,7 @@ const projectsData = [
     title: "CodeKids — Educational Coding Game",
     description:
       "Educational mobile game teaching programming basics to children (10+) with a dark-space progression map, interactive quizzes, streak and flame rewards, server-validated anti-cheat logic, multi-language support (EN/FR/AR with RTL), and a PIN-protected parent analytics area. Technologies: .NET 8, ASP.NET Core, Entity Framework Core, SQLite, JWT, Flutter, Dart, Riverpod, GoRouter, Dio.",
-    // TODO: Add your CodeKids GitHub repository URL here when ready
-    ghLink: "",
+    ghLink: "https://github.com/emnabm/CodeKids",
   },
   {
     id: "clubedge",
