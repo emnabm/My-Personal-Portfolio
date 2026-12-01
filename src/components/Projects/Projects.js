@@ -1,12 +1,9 @@
-import React, { useState } from "react";
+import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
-import ProjectDetailModal from "./ProjectDetailModal";
 import projectsData from "./projectsData";
 
 function Projects() {
-  const [selectedProject, setSelectedProject] = useState(null);
-
   return (
     <Container fluid className="project-section" id="projects">
       <Container>
@@ -26,20 +23,11 @@ function Projects() {
                 description={project.description}
                 ghLink={project.ghLink}
                 demoLink={project.demoLink}
-                tags={project.tags}
-                onViewDetails={
-                  project.details ? () => setSelectedProject(project) : undefined
-                }
               />
             </Col>
           ))}
         </Row>
       </Container>
-
-      <ProjectDetailModal
-        project={selectedProject}
-        onHide={() => setSelectedProject(null)}
-      />
     </Container>
   );
 }
