@@ -1,6 +1,7 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import { SiNextdotjs, SiNestjs, SiAngular, SiMysql } from "react-icons/si";
+import { SiNextdotjs, SiNestjs, SiAngular, SiMysql, SiPytorch } from "react-icons/si";
+import { MdVisibility, MdLayers } from "react-icons/md";
 import C from "../../Assets/TechIcons/C++.svg";
 import Javascript from "../../Assets/TechIcons/Javascript.svg";
 import Node from "../../Assets/TechIcons/Node.svg";
@@ -27,6 +28,18 @@ function Techstack() {
       <Col xs={4} md={2} className="tech-icons">
         <img src={Python} alt="Python" />
         <div className="tech-icons-text">Python</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiPytorch fontSize={"24px"} />
+        <div className="tech-icons-text">PyTorch</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <MdVisibility fontSize={"24px"} />
+        <div className="tech-icons-text">Computer Vision</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <MdLayers fontSize={"24px"} />
+        <div className="tech-icons-text">U-Net</div>
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <img src={Java} alt="Java" />
