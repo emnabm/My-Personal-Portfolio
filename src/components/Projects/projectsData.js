@@ -26,7 +26,7 @@ const projectsData = [
     isBlog: false,
     title: "CodeKids — Educational Coding Game",
     description:
-      "Educational mobile game teaching programming basics to children (10+) with a dark-space progression map, interactive quizzes, streak and flame rewards, server-validated anti-cheat logic, multi-language support (EN/FR/AR with RTL), and a PIN-protected parent analytics area. Technologies: .NET 8, ASP.NET Core, Entity Framework Core, SQLite, JWT, Flutter, Dart, Riverpod, GoRouter, Dio.",
+      "Educational mobile game teaching programming basics to children with a progression map, interactive quizzes, server-validated anti-cheat logic, and a PIN-protected parent dashboard. Technologies: .NET 8, ASP.NET Core, Entity Framework Core, SQLite, JWT, Flutter, Dart, Riverpod, GoRouter, Dio.",
     ghLink: "https://github.com/emnabm/CodeKids",
   },
   {
